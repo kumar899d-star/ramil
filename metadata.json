@@ -1,0 +1,6 @@
+{
+  "name": "CrimsonMetrics True Crime Studio",
+  "description": "Bento Grid True Crime & Mystery documentary optimization suite with hook critique, tension curve analysis, ethical compliance safety, thumbnail & title strategy, and SEO generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
